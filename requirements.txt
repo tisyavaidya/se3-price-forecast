@@ -1,0 +1,10 @@
+pandas>=2.1
+pyarrow>=14
+numpy>=1.26
+requests>=2.31
+scikit-learn>=1.4
+lightgbm>=4.3
+holidays>=0.50
+matplotlib>=3.8
+tabulate>=0.9
+pytest>=7

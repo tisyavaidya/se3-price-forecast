@@ -1,0 +1,47 @@
+{
+  "point": {
+    "naive_d1": {
+      "MAE": 32.321,
+      "RMSE": 45.641,
+      "MAE vs naive": 0.0
+    },
+    "naive_d7": {
+      "MAE": 41.123,
+      "RMSE": 56.63,
+      "MAE vs naive": -0.272
+    },
+    "ridge": {
+      "MAE": 29.161,
+      "RMSE": 39.969,
+      "MAE vs naive": 0.098
+    },
+    "lgbm": {
+      "MAE": 26.281,
+      "RMSE": 37.26,
+      "MAE vs naive": 0.187
+    },
+    "q_med": {
+      "MAE": 26.027,
+      "RMSE": 37.797,
+      "MAE vs naive": 0.195
+    }
+  },
+  "interval": {
+    "quantile LightGBM": {
+      "coverage": 0.505,
+      "target": 0.8,
+      "mean width": 41.27,
+      "interval score": 142.13
+    },
+    "conformalised (CQR)": {
+      "coverage": 0.792,
+      "target": 0.8,
+      "mean width": 75.598,
+      "interval score": 107.122
+    }
+  },
+  "test_from": "2025-12-01",
+  "test_to": "2026-12-18",
+  "test_hours": 9184,
+  "train_from": "2024-04-01"
+}

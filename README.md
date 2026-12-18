@@ -6,6 +6,8 @@
 
 Electricity prices in SE3 are spiky and sometimes negative, and over the period studied they range from −€60 to over €700/MWh. A point forecast on its own isn't enough for anyone deciding when to charge a battery or run a heat pump; they need to know *how uncertain* that forecast is. This project compares models for the point forecast and then uses **conformal prediction** to calibrate the uncertainty.
 
+📓 **Full walkthrough: [`notebooks/se3_price_forecast.ipynb`](notebooks/se3_price_forecast.ipynb)**. It covers data, exploration, features, models, conformal calibration and failure analysis, with all outputs included.
+
 ![Forecast week](reports/figures/forecast_week.png)
 
 ## Results
@@ -70,7 +72,8 @@ Held-out test period: **1 Dec 2025 – 18 Dec 2026, 9,184 hourly forecasts**. Th
 
 ```bash
 pip install -r requirements.txt
-python scripts/run.py            # download → features → walk-forward backtest → report (~10 min)
+jupyter lab notebooks/se3_price_forecast.ipynb   # the walkthrough
+python scripts/run.py            # or headless: download → backtest → reports/ (~10 min)
 pytest
 ```
 
@@ -83,6 +86,7 @@ src/se3/
   models.py     ridge, LightGBM, quantile LightGBM, walk-forward backtest, adaptive CQR
   evaluate.py   MAE/RMSE, coverage, interval (Winkler) score, monthly breakdown
   plots.py      figures
+notebooks/      step-by-step analysis (start here)
 scripts/run.py  end-to-end pipeline
 tests/          transform round-trip, conformal coverage, no-leakage check
 ```
